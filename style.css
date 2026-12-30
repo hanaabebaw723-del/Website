@@ -1,0 +1,70 @@
+
+/* 
+margin:0;
+padding:0;
+box-sizing:0; */
+body h1{
+    text-align:center;
+}
+p {text-align: center;}
+h1 {text-align:left ;}
+body {background-color: ghostwhite;}
+h2{color: black;text-align:center;}
+p{margin; 20px ;}
+main img{
+    width:30%;
+}
+.login{
+    display:flex;
+}
+.111{
+    width:20%;
+}
+.ttt{
+    float: left;
+}
+.11{font font-weight:500px ;}
+.logo{
+    
+    display: flex;
+    width:100px;
+    height: 100px;}
+    .wrapper{align-items: right;
+        
+    }
+    lmg{margin-left: ;}
+    
+ .img{height:300px;}
+      {width: 500px;}
+  .ghost{
+      display:flex;
+  }    
+  .ghost img{
+      height:200px;
+  }
+.img {display: flex;}.social-icons a {
+  margin: 0 10px;
+  font-size: 24px;
+  color: #444;
+  text-decoration: none;
+  width:30%;
+}
+.img img{
+    height:300px;
+}
+.me img{
+    height:200px;
+}
+.social-icons a:hover {
+  color: #0077ff;
+}
+.haddis {display: flex;}
+.haddis img{heght:200px;}
+.me{display:flex;}
+{width: 200px;}
+{height: 200px;}
+.links {background-color:gainsboro;}
+.i{background-color:black;}
+ .my {text-align :center;}
+.site footer {background-color: gainsboro;}
+.44{background-color :gainsboro; }
